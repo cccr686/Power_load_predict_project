@@ -36,7 +36,6 @@ Power_load_predict_project/
 - **Python 3.x**: 项目开发语言
 - **XGBoost**: 梯度提升树算法，用于构建预测模型
 - **Pandas**: 数据处理与分析
-- **NumPy**: 数值计算
 - **Scikit-learn**: 机器学习工具库，用于模型评估
 - **Matplotlib**: 数据可视化（可选）
 
